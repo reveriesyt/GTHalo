@@ -1,6 +1,6 @@
 Download: https://github.com/reveriesyt/GTHalo/releases
 
-GTHalo v0.0.42 pre-alpha
+GTHalo v0.0.5 pre-alpha
 =======================
 Halo: Reach player simulation inside GTA V Enhanced's Los Santos. Forge AI build with the
 Legion Square map, AI squads, vehicles and capital ships. Pre-alpha: expect bugs and crashes.
