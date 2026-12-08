@@ -5,6 +5,8 @@ GTHalo v0.0.5 pre-alpha
 Halo: Reach player simulation inside GTA V Enhanced's Los Santos. Forge AI build with the
 Legion Square map, AI squads, vehicles and capital ships. Pre-alpha: expect bugs and crashes.
 
+- Credit to Weaver900 for the Flood Juggernaut tag and custom animations, from Ultimate Firefight Sandtrap 4.0.
+
 Requirements
 ------------
 - Halo Reach Editing Kit (HREK, Steam), current build (reach_tag_test.exe).
